@@ -1,0 +1,1 @@
+<footer class="footer"><div class="container"><strong>WanderWay</strong><p>Explore more. Travel better.</p><small>© <?=date('Y')?> WanderWay Travel Management System</small></div></footer></body></html>
